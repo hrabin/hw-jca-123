@@ -1,0 +1,6 @@
+*-bak
+fp-info-cache
+jca-123-backups
+*.dcm
+tmp*
+*.kicad_prl
